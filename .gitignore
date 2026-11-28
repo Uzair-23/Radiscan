@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Data and artefacts -- never commit these
+data/raw/
+data/splits/
+data/uploads/
+data/heatmaps/
+models/checkpoints/
+logs/
+results/
+*.pth
+*.db
+
+# Project reports, presentations & documents
+project_report/
+project_reports/
+report/
+reports/
+presentation/
+presentations/
+ppt/
+ppts/
+slides/
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+~$*
+*_backup.*
+
+# Node
+node_modules/
+.next/
+out/
+
+# Env
+.env
+.env.local
+web/.env.local
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# paper build artefacts
+paper/node_modules/
+paper/out/*.pdf
+paper/out/_*
+
+# TypeScript incremental build cache
+*.tsbuildinfo
